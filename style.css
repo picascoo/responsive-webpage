@@ -1,0 +1,98 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base styles */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+header, footer {
+  background-color: #004466;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Navigation uses Flexbox */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  background-color: #0077aa;
+}
+
+nav ul li {
+  margin: 0 1rem;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 1rem;
+  display: block;
+}
+
+/* Change link color on hover */
+nav ul li a:hover {
+  background-color: #005577;
+  border-radius: 4px;
+}
+
+/* Main layout uses Grid */
+main {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+/* Content and sidebar styling */
+.content {
+  background: #e0f7fa;
+  padding: 1rem;
+}
+
+.sidebar {
+  background: #b2ebf2;
+  padding: 1rem;
+}
+
+/* Footer */
+footer {
+  margin-top: 2rem;
+}
+
+/* Responsive Breakpoints */
+
+/* Tablet */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  main {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  nav ul li {
+    margin: 0.5rem 0;
+  }
+
+  main {
+    padding: 0.5rem;
+  }
+}
